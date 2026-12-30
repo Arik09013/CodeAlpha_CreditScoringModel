@@ -1,0 +1,36 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# Temporary / OS files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Downloaded raw & intermediate data files (re-created automatically by src/data_loader.py)
+data/german.data
+data/german_credit_clean.csv
+
+# Temporary checkpoints
+*.ckpt
+checkpoints/
